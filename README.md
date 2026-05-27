@@ -7,14 +7,14 @@
 
 ## 🚀 About Me
 
-I am a growth-driven, detail-oriented and analytical engineering student with a strong interest in **data analysis, problem solving, and technology-driven decision making**.
+I am a growth-driven, detail-oriented and analytical engineering student with a strong interest in **Data Science & Analysis, Problem Solving, and Tech-driven Decision Making**.
 
 I focus on building:
 - Structured and scalable solutions  
 - Insightful data-driven analysis  
 - Clean and professional project outputs  
 
-I enjoy working on problems that involve **logic, patterns, and real-world applications**, especially in areas like **data analytics, business intelligence, and explore AI tools**.
+I enjoy working on problems that involve **logics and real-world applications**, especially in areas like **data analytics, business intelligence, and exploring AI tools**.
 
 ---
 
@@ -60,7 +60,7 @@ I enjoy working on problems that involve **logic, patterns, and real-world appli
 ## 🎯 Career Interests
 
 - Data Analyst / Business Intelligence Analyst  
-- Business Analyst  
+- Data Scientist / Data Engineer
 - Technology & Strategy Roles  
 
 ---
