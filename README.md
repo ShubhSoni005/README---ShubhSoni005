@@ -57,14 +57,6 @@ I enjoy working on problems that involve **logics and real-world applications**,
 
 ---
 
-## 🎯 Career Interests
-
-- Data Analyst / Business Intelligence Analyst  
-- Data Scientist / Data Engineer
-- Technology & Strategy Roles  
-
----
-
 ## 📫 Connect With Me
 
 - LinkedIn : www.linkedin.com/in/shubhasoni  
